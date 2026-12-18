@@ -46,7 +46,7 @@
     "test-cov": "nyc mocha --reporter dot --check-leaks test/",
     "qac": "qa-control . -v",
     "all": "npm test && npm run test-cov && npm run qac",
-    "start": "node example/server.js"
+    "start": "node ./bin/multilang-run.js"
   },
   "files": [
     "bin",
@@ -56,6 +56,7 @@
     "coverage": 99,
     "run-in": "server",
     "type": "cmd-tool",
-    "gha": "all"
+    "gha": "all",
+    "test-appveyor": true
   }
 }
