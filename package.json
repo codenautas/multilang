@@ -25,8 +25,8 @@
     "uuid": ">=14.0.0"
   },
   "dependencies": {
-    "commander": "^15.0.0",
-    "js-yaml": "^5.5.0",
+    "commander": "^15.1.0",
+    "js-yaml": "^5.6.0",
     "strip-bom-string": "^1.0.0",
     "best-globals": "^2.2.3"
   },
@@ -35,7 +35,7 @@
     "nyc": "^18.0.0",
     "mocha": "^12.0.3",
     "expect-called": "^0.4.0",
-    "qa-control": "^0.12.2"
+    "qa-control": "^0.16.0"
   },
   "engines": {
     "node": ">= 22"
